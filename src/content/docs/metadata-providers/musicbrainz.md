@@ -9,6 +9,14 @@ MusicBrainz is an open music encyclopedia that helps Music Assistant match the s
 
 ## Features
 
+### Track genres
+
+When Music Assistant links a library track to a MusicBrainz recording, it can fill in missing genres from that recording. This requires **Enable metadata retrieval from online metadata sources** in [Metadata settings](/settings/metadata-provider-settings/#metadata-settings). If the track already has genre tags or genre mappings, linking leaves them alone. Your genre exclusions still apply.
+
+A track can have a MusicBrainz ID and still have no genre. Some recordings have no genres, and Music Assistant can identify tracks from an album without looking up each recording separately.
+
+### Artist events
+
 Music Assistant can show an **Artist Events** recommendation row with important dates: artist birthdays, memorials (death anniversaries), band founding dates, and disbanded dates. When enabled, this recommendation row appears on your Discover page.
 
 <img width="2160" height="1188" alt="Artist Events recommendation showing timeline of events" src="/assets/screenshots/musicbrainz/timeline.png" loading="lazy" />
